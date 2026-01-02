@@ -1,0 +1,26 @@
+# Arduino build files
+*.hex
+*.elf
+*.eep
+*.lss
+*.map
+*.sym
+
+# IDE files
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
+
+# Build directories
+build/
+.build/
+
+# Backup files
+*~
+*.bak
+*.tmp
+*.orig
+
+# System files
+Thumbs.db
